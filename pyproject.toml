@@ -11,4 +11,6 @@ dependencies = [
     "openai>=3.76.1",
     "python-dotenv>=1.2.5",
     "requests>=2.34.2",
+    "sqlitesearch>=0.3.0",
+    "toyaikit>=0.0.11",
 ]
